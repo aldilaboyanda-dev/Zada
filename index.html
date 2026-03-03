@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Zada!</title>
+    <style>
+        body {
+            background-color: #fdf6e3;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #ff7f50;
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .balloon {
+            width: 100px;
+            height: 150px;
+            background-color: #ffcccb;
+            border-radius: 50px;
+            display: inline-block;
+            margin: 10px;
+            position: relative;
+        }
+        .balloon::after {
+            content: '';
+            width: 6px;
+            height: 50px;
+            background: #999;
+            position: absolute;
+            left: 50%;
+            margin-left: -3px;
+            bottom: -50px;
+        }
+        .cake {
+            width: 200px;
+            height: 100px;
+            background-color: #f5deb3;
+            border-radius: 20px;
+            position: relative;
+            margin: 50px auto;
+        }
+        .candle {
+            width: 10px;
+            height: 30px;
+            background-color: #ff4500;
+            position: absolute;
+            bottom: 100%;
+            left: 20%;
+            margin-left: -5px;
+        }
+        .candle:nth-child(2) { left: 50%; }
+        .candle:nth-child(3) { left: 80%; }
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday Zada Afla Hasro!</h1>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="cake">
+        <div class="candle"></div>
+        <div class="candle"></div>
+        <div class="candle"></div>
+    </div>
+    <p>Wishing you a day filled with love, joy, and unforgettable memories!</p>
+</body>
+</html>
